@@ -1,0 +1,601 @@
+dataset,experiment_id,split_id,seed,drug_id,role,train_rank
+SciPlex3,EXP_D,original,,PHA-680632,train,1
+SciPlex3,EXP_D,original,,Selisistat (EX 527),train,2
+SciPlex3,EXP_D,original,,Motesanib Diphosphate (AMG-706),train,3
+SciPlex3,EXP_D,original,,Filgotinib (GLPG0634),train,4
+SciPlex3,EXP_D,original,,UNC0379,train,5
+SciPlex3,EXP_D,original,,Aurora A Inhibitor I,train,6
+SciPlex3,EXP_D,original,,Gandotinib (LY2784544),train,7
+SciPlex3,EXP_D,original,,WP1066,train,8
+SciPlex3,EXP_D,original,,AZD1480,train,9
+SciPlex3,EXP_D,original,,Fulvestrant,train,10
+SciPlex3,EXP_D,original,,AT9283,train,11
+SciPlex3,EXP_D,original,,Linifanib (ABT-869),train,12
+SciPlex3,EXP_D,original,,Avagacestat (BMS-708163),train,13
+SciPlex3,EXP_D,original,,Tacedinaline (CI994),train,14
+SciPlex3,EXP_D,original,,ITSA-1 (ITSA1),train,15
+SciPlex3,EXP_D,original,,Ramelteon,train,16
+SciPlex3,EXP_D,original,,Pracinostat (SB939),train,17
+SciPlex3,EXP_D,original,,Carmofur,train,18
+SciPlex3,EXP_D,original,,AG-14361,train,19
+SciPlex3,EXP_D,original,,Daphnetin,train,20
+SciPlex3,EXP_D,original,,MLN8054,train,21
+SciPlex3,EXP_D,original,,Cediranib (AZD2171),train,22
+SciPlex3,EXP_D,original,,UNC0631,train,23
+SciPlex3,EXP_D,original,,"Tozasertib (VX-680, MK-0457)",train,24
+SciPlex3,EXP_D,original,,Cimetidine ,train,25
+SciPlex3,EXP_D,original,,Ki16425,train,26
+SciPlex3,EXP_D,original,,Tazemetostat (EPZ-6438),train,27
+SciPlex3,EXP_D,original,,Glesatinib?(MGCD265),train,28
+SciPlex3,EXP_D,original,,Ofloxacin,train,29
+SciPlex3,EXP_D,original,,Lenalidomide (CC-5013),train,30
+SciPlex3,EXP_D,original,,Tofacitinib (CP-690550) Citrate,train,31
+SciPlex3,EXP_D,original,,ENMD-2076,train,32
+SciPlex3,EXP_D,original,,Streptozotocin (STZ),train,33
+SciPlex3,EXP_D,original,,Lapatinib (GW-572016) Ditosylate,train,34
+SciPlex3,EXP_D,original,,Aminoglutethimide ,train,35
+SciPlex3,EXP_D,original,,M344,dev,
+SciPlex3,EXP_D,original,,TGX-221,dev,
+SciPlex3,EXP_D,original,,Nintedanib (BIBF 1120),dev,
+SciPlex3,EXP_D,original,,GSK1070916,dev,
+SciPlex3,EXP_D,original,,AG-490 (Tyrphostin B42),dev,
+SciPlex3,EXP_D,original,,Tanespimycin (17-AAG),dev,
+SciPlex3,EXP_D,original,,Thalidomide,dev,
+SciPlex3,EXP_D,original,,BMS-265246,dev,
+SciPlex3,EXP_D,original,,CUDC-101,dev,
+SciPlex3,EXP_D,original,,AC480 (BMS-599626),dev,
+SciPlex3,EXP_D,original,,Mesna ,dev,
+SciPlex3,EXP_D,original,,Sirtinol,dev,
+SciPlex3,EXP_D,original,,AZ 960,dev,
+SciPlex3,EXP_D,original,,AR-42,dev,
+SciPlex3,EXP_D,original,,Roxadustat (FG-4592),dev,
+SciPlex3,EXP_D,original,,KW-2449,dev,
+SciPlex3,EXP_D,original,,Dacinostat (LAQ824),dev,
+SciPlex3,EXP_D,original,,TG101209,dev,
+SciPlex3,EXP_D,original,,MK-5108 (VX-689),dev,
+SciPlex3,EXP_D,original,,AMG-900,dev,
+SciPlex3,EXP_D,original,,Thiotepa,test,
+SciPlex3,EXP_D,original,,S3I-201,test,
+SciPlex3,EXP_D,original,,(+)-JQ1,test,
+SciPlex3,EXP_D,original,,Trametinib (GSK1120212),test,
+SciPlex3,EXP_D,original,,Clevudine ,test,
+SciPlex3,EXP_D,original,,Trichostatin A (TSA),test,
+SciPlex3,EXP_D,original,,Zileuton,test,
+SciPlex3,EXP_D,original,,PF-3845,test,
+SciPlex3,EXP_D,original,,GSK J1,test,
+SciPlex3,EXP_D,original,,Raltitrexed,test,
+SciPlex3,EXP_D,original,,UNC1999,test,
+SciPlex3,EXP_D,original,,"Fluorouracil (5-Fluoracil, 5-FU)",test,
+SciPlex3,EXP_D,original,,Givinostat (ITF2357),test,
+SciPlex3,EXP_D,original,,AICAR (Acadesine),test,
+SciPlex3,EXP_D,original,,PFI-1 (PF-6405761),test,
+SciPlex3,EXP_D,original,,XAV-939,test,
+SciPlex3,EXP_D,original,,Iniparib (BSI-201),test,
+SciPlex3,EXP_D,original,,TAK-901,test,
+SciPlex3,EXP_D,original,,SB431542,test,
+SciPlex3,EXP_D,original,,EED226,test,
+SciPlex3,EXP_D,original,,"Cerdulatinib (PRT062070, PRT2070)",test,
+SciPlex3,EXP_D,original,,Tranylcypromine (2-PCPA) HCl,test,
+SciPlex3,EXP_D,original,,Ellagic acid,test,
+SciPlex3,EXP_D,original,,Mercaptopurine (6-MP),test,
+SciPlex3,EXP_D,original,,Tie2 kinase inhibitor,test,
+SciPlex3,EXP_D,original,,Decitabine,test,
+SciPlex3,EXP_D,original,,Prednisone ,test,
+SciPlex3,EXP_D,original,,PF-573228,test,
+SciPlex3,EXP_D,original,,Tucidinostat (Chidamide),test,
+SciPlex3,EXP_D,original,,"Baricitinib (LY3009104, INCB028050)",test,
+SciPlex3,EXP_D,original,,Panobinostat (LBH589),test,
+SciPlex3,EXP_D,original,,Pelitinib (EKB-569),test,
+SciPlex3,EXP_D,original,,Anacardic Acid,test,
+SciPlex3,EXP_D,original,,Meprednisone,test,
+SciPlex3,EXP_D,original,,Droxinostat,test,
+SciPlex3,EXP_D,original,,WHI-P154,test,
+SciPlex3,EXP_D,original,,PD173074,test,
+SciPlex3,EXP_D,original,,Tubastatin A HCl,test,
+SciPlex3,EXP_D,original,,Regorafenib (BAY 73-4506),test,
+SciPlex3,EXP_D,original,,MK-0752,test,
+SciPlex3,EXP_D,original,,CYC116,test,
+SciPlex3,EXP_D,original,,CEP-33779,test,
+SciPlex3,EXP_D,original,,Entacapone,test,
+SciPlex3,EXP_D,original,,ABT-737,test,
+SciPlex3,EXP_D,original,,A-366,test,
+SciPlex3,EXP_D,seed_13,13,Selisistat (EX 527),train,1
+SciPlex3,EXP_D,seed_13,13,Lenalidomide (CC-5013),train,2
+SciPlex3,EXP_D,seed_13,13,TGX-221,train,3
+SciPlex3,EXP_D,seed_13,13,Ramelteon,train,4
+SciPlex3,EXP_D,seed_13,13,Carmofur,train,5
+SciPlex3,EXP_D,seed_13,13,Dacinostat (LAQ824),train,6
+SciPlex3,EXP_D,seed_13,13,Lapatinib (GW-572016) Ditosylate,train,7
+SciPlex3,EXP_D,seed_13,13,"Tozasertib (VX-680, MK-0457)",train,8
+SciPlex3,EXP_D,seed_13,13,AC480 (BMS-599626),train,9
+SciPlex3,EXP_D,seed_13,13,Zileuton,train,10
+SciPlex3,EXP_D,seed_13,13,PFI-1 (PF-6405761),train,11
+SciPlex3,EXP_D,seed_13,13,Tacedinaline (CI994),train,12
+SciPlex3,EXP_D,seed_13,13,SB431542,train,13
+SciPlex3,EXP_D,seed_13,13,AMG-900,train,14
+SciPlex3,EXP_D,seed_13,13,WHI-P154,train,15
+SciPlex3,EXP_D,seed_13,13,Roxadustat (FG-4592),train,16
+SciPlex3,EXP_D,seed_13,13,Anacardic Acid,train,17
+SciPlex3,EXP_D,seed_13,13,Mesna ,train,18
+SciPlex3,EXP_D,seed_13,13,Mercaptopurine (6-MP),train,19
+SciPlex3,EXP_D,seed_13,13,Regorafenib (BAY 73-4506),train,20
+SciPlex3,EXP_D,seed_13,13,Ki16425,train,21
+SciPlex3,EXP_D,seed_13,13,MK-5108 (VX-689),train,22
+SciPlex3,EXP_D,seed_13,13,GSK1070916,train,23
+SciPlex3,EXP_D,seed_13,13,Nintedanib (BIBF 1120),train,24
+SciPlex3,EXP_D,seed_13,13,UNC1999,train,25
+SciPlex3,EXP_D,seed_13,13,UNC0631,train,26
+SciPlex3,EXP_D,seed_13,13,Pelitinib (EKB-569),train,27
+SciPlex3,EXP_D,seed_13,13,Entacapone,train,28
+SciPlex3,EXP_D,seed_13,13,"Fluorouracil (5-Fluoracil, 5-FU)",train,29
+SciPlex3,EXP_D,seed_13,13,Raltitrexed,train,30
+SciPlex3,EXP_D,seed_13,13,Clevudine ,train,31
+SciPlex3,EXP_D,seed_13,13,Tranylcypromine (2-PCPA) HCl,train,32
+SciPlex3,EXP_D,seed_13,13,PD173074,train,33
+SciPlex3,EXP_D,seed_13,13,A-366,train,34
+SciPlex3,EXP_D,seed_13,13,CYC116,train,35
+SciPlex3,EXP_D,seed_13,13,Glesatinib?(MGCD265),dev,
+SciPlex3,EXP_D,seed_13,13,Thiotepa,dev,
+SciPlex3,EXP_D,seed_13,13,Tofacitinib (CP-690550) Citrate,dev,
+SciPlex3,EXP_D,seed_13,13,TG101209,dev,
+SciPlex3,EXP_D,seed_13,13,ABT-737,dev,
+SciPlex3,EXP_D,seed_13,13,Droxinostat,dev,
+SciPlex3,EXP_D,seed_13,13,Streptozotocin (STZ),dev,
+SciPlex3,EXP_D,seed_13,13,Prednisone ,dev,
+SciPlex3,EXP_D,seed_13,13,Ofloxacin,dev,
+SciPlex3,EXP_D,seed_13,13,Decitabine,dev,
+SciPlex3,EXP_D,seed_13,13,Gandotinib (LY2784544),dev,
+SciPlex3,EXP_D,seed_13,13,GSK J1,dev,
+SciPlex3,EXP_D,seed_13,13,"Baricitinib (LY3009104, INCB028050)",dev,
+SciPlex3,EXP_D,seed_13,13,Aminoglutethimide ,dev,
+SciPlex3,EXP_D,seed_13,13,PHA-680632,dev,
+SciPlex3,EXP_D,seed_13,13,WP1066,dev,
+SciPlex3,EXP_D,seed_13,13,AICAR (Acadesine),dev,
+SciPlex3,EXP_D,seed_13,13,Tucidinostat (Chidamide),dev,
+SciPlex3,EXP_D,seed_13,13,Tubastatin A HCl,dev,
+SciPlex3,EXP_D,seed_13,13,MLN8054,dev,
+SciPlex3,EXP_D,seed_13,13,AZ 960,test,
+SciPlex3,EXP_D,seed_13,13,Ellagic acid,test,
+SciPlex3,EXP_D,seed_13,13,TAK-901,test,
+SciPlex3,EXP_D,seed_13,13,Pracinostat (SB939),test,
+SciPlex3,EXP_D,seed_13,13,AG-490 (Tyrphostin B42),test,
+SciPlex3,EXP_D,seed_13,13,AZD1480,test,
+SciPlex3,EXP_D,seed_13,13,M344,test,
+SciPlex3,EXP_D,seed_13,13,XAV-939,test,
+SciPlex3,EXP_D,seed_13,13,AR-42,test,
+SciPlex3,EXP_D,seed_13,13,Linifanib (ABT-869),test,
+SciPlex3,EXP_D,seed_13,13,EED226,test,
+SciPlex3,EXP_D,seed_13,13,Givinostat (ITF2357),test,
+SciPlex3,EXP_D,seed_13,13,Filgotinib (GLPG0634),test,
+SciPlex3,EXP_D,seed_13,13,ITSA-1 (ITSA1),test,
+SciPlex3,EXP_D,seed_13,13,Tie2 kinase inhibitor,test,
+SciPlex3,EXP_D,seed_13,13,Meprednisone,test,
+SciPlex3,EXP_D,seed_13,13,PF-573228,test,
+SciPlex3,EXP_D,seed_13,13,AT9283,test,
+SciPlex3,EXP_D,seed_13,13,Trametinib (GSK1120212),test,
+SciPlex3,EXP_D,seed_13,13,Sirtinol,test,
+SciPlex3,EXP_D,seed_13,13,Cimetidine ,test,
+SciPlex3,EXP_D,seed_13,13,Avagacestat (BMS-708163),test,
+SciPlex3,EXP_D,seed_13,13,BMS-265246,test,
+SciPlex3,EXP_D,seed_13,13,KW-2449,test,
+SciPlex3,EXP_D,seed_13,13,Motesanib Diphosphate (AMG-706),test,
+SciPlex3,EXP_D,seed_13,13,CUDC-101,test,
+SciPlex3,EXP_D,seed_13,13,Thalidomide,test,
+SciPlex3,EXP_D,seed_13,13,Aurora A Inhibitor I,test,
+SciPlex3,EXP_D,seed_13,13,UNC0379,test,
+SciPlex3,EXP_D,seed_13,13,Cediranib (AZD2171),test,
+SciPlex3,EXP_D,seed_13,13,ENMD-2076,test,
+SciPlex3,EXP_D,seed_13,13,AG-14361,test,
+SciPlex3,EXP_D,seed_13,13,Tanespimycin (17-AAG),test,
+SciPlex3,EXP_D,seed_13,13,S3I-201,test,
+SciPlex3,EXP_D,seed_13,13,Iniparib (BSI-201),test,
+SciPlex3,EXP_D,seed_13,13,CEP-33779,test,
+SciPlex3,EXP_D,seed_13,13,Panobinostat (LBH589),test,
+SciPlex3,EXP_D,seed_13,13,MK-0752,test,
+SciPlex3,EXP_D,seed_13,13,"Cerdulatinib (PRT062070, PRT2070)",test,
+SciPlex3,EXP_D,seed_13,13,Daphnetin,test,
+SciPlex3,EXP_D,seed_13,13,Tazemetostat (EPZ-6438),test,
+SciPlex3,EXP_D,seed_13,13,PF-3845,test,
+SciPlex3,EXP_D,seed_13,13,(+)-JQ1,test,
+SciPlex3,EXP_D,seed_13,13,Fulvestrant,test,
+SciPlex3,EXP_D,seed_13,13,Trichostatin A (TSA),test,
+SciPlex3,EXP_D,seed_42,42,Clevudine ,train,1
+SciPlex3,EXP_D,seed_42,42,Cediranib (AZD2171),train,2
+SciPlex3,EXP_D,seed_42,42,S3I-201,train,3
+SciPlex3,EXP_D,seed_42,42,AG-14361,train,4
+SciPlex3,EXP_D,seed_42,42,Lapatinib (GW-572016) Ditosylate,train,5
+SciPlex3,EXP_D,seed_42,42,BMS-265246,train,6
+SciPlex3,EXP_D,seed_42,42,KW-2449,train,7
+SciPlex3,EXP_D,seed_42,42,Glesatinib?(MGCD265),train,8
+SciPlex3,EXP_D,seed_42,42,Tubastatin A HCl,train,9
+SciPlex3,EXP_D,seed_42,42,Iniparib (BSI-201),train,10
+SciPlex3,EXP_D,seed_42,42,Motesanib Diphosphate (AMG-706),train,11
+SciPlex3,EXP_D,seed_42,42,Ki16425,train,12
+SciPlex3,EXP_D,seed_42,42,Cimetidine ,train,13
+SciPlex3,EXP_D,seed_42,42,TG101209,train,14
+SciPlex3,EXP_D,seed_42,42,Prednisone ,train,15
+SciPlex3,EXP_D,seed_42,42,A-366,train,16
+SciPlex3,EXP_D,seed_42,42,Dacinostat (LAQ824),train,17
+SciPlex3,EXP_D,seed_42,42,Zileuton,train,18
+SciPlex3,EXP_D,seed_42,42,UNC0379,train,19
+SciPlex3,EXP_D,seed_42,42,Entacapone,train,20
+SciPlex3,EXP_D,seed_42,42,MK-0752,train,21
+SciPlex3,EXP_D,seed_42,42,Nintedanib (BIBF 1120),train,22
+SciPlex3,EXP_D,seed_42,42,Ofloxacin,train,23
+SciPlex3,EXP_D,seed_42,42,Decitabine,train,24
+SciPlex3,EXP_D,seed_42,42,WP1066,train,25
+SciPlex3,EXP_D,seed_42,42,(+)-JQ1,train,26
+SciPlex3,EXP_D,seed_42,42,Tie2 kinase inhibitor,train,27
+SciPlex3,EXP_D,seed_42,42,Tazemetostat (EPZ-6438),train,28
+SciPlex3,EXP_D,seed_42,42,Tranylcypromine (2-PCPA) HCl,train,29
+SciPlex3,EXP_D,seed_42,42,Mercaptopurine (6-MP),train,30
+SciPlex3,EXP_D,seed_42,42,GSK1070916,train,31
+SciPlex3,EXP_D,seed_42,42,PHA-680632,train,32
+SciPlex3,EXP_D,seed_42,42,Pelitinib (EKB-569),train,33
+SciPlex3,EXP_D,seed_42,42,Sirtinol,train,34
+SciPlex3,EXP_D,seed_42,42,AT9283,train,35
+SciPlex3,EXP_D,seed_42,42,Lenalidomide (CC-5013),dev,
+SciPlex3,EXP_D,seed_42,42,XAV-939,dev,
+SciPlex3,EXP_D,seed_42,42,Mesna ,dev,
+SciPlex3,EXP_D,seed_42,42,Carmofur,dev,
+SciPlex3,EXP_D,seed_42,42,AG-490 (Tyrphostin B42),dev,
+SciPlex3,EXP_D,seed_42,42,PD173074,dev,
+SciPlex3,EXP_D,seed_42,42,Tanespimycin (17-AAG),dev,
+SciPlex3,EXP_D,seed_42,42,Droxinostat,dev,
+SciPlex3,EXP_D,seed_42,42,Aurora A Inhibitor I,dev,
+SciPlex3,EXP_D,seed_42,42,AICAR (Acadesine),dev,
+SciPlex3,EXP_D,seed_42,42,Selisistat (EX 527),dev,
+SciPlex3,EXP_D,seed_42,42,CYC116,dev,
+SciPlex3,EXP_D,seed_42,42,"Baricitinib (LY3009104, INCB028050)",dev,
+SciPlex3,EXP_D,seed_42,42,GSK J1,dev,
+SciPlex3,EXP_D,seed_42,42,Filgotinib (GLPG0634),dev,
+SciPlex3,EXP_D,seed_42,42,Tucidinostat (Chidamide),dev,
+SciPlex3,EXP_D,seed_42,42,Regorafenib (BAY 73-4506),dev,
+SciPlex3,EXP_D,seed_42,42,MLN8054,dev,
+SciPlex3,EXP_D,seed_42,42,Anacardic Acid,dev,
+SciPlex3,EXP_D,seed_42,42,CUDC-101,dev,
+SciPlex3,EXP_D,seed_42,42,SB431542,test,
+SciPlex3,EXP_D,seed_42,42,Streptozotocin (STZ),test,
+SciPlex3,EXP_D,seed_42,42,"Cerdulatinib (PRT062070, PRT2070)",test,
+SciPlex3,EXP_D,seed_42,42,"Tozasertib (VX-680, MK-0457)",test,
+SciPlex3,EXP_D,seed_42,42,CEP-33779,test,
+SciPlex3,EXP_D,seed_42,42,PFI-1 (PF-6405761),test,
+SciPlex3,EXP_D,seed_42,42,Ramelteon,test,
+SciPlex3,EXP_D,seed_42,42,AR-42,test,
+SciPlex3,EXP_D,seed_42,42,Thiotepa,test,
+SciPlex3,EXP_D,seed_42,42,Trichostatin A (TSA),test,
+SciPlex3,EXP_D,seed_42,42,Fulvestrant,test,
+SciPlex3,EXP_D,seed_42,42,PF-3845,test,
+SciPlex3,EXP_D,seed_42,42,ENMD-2076,test,
+SciPlex3,EXP_D,seed_42,42,TAK-901,test,
+SciPlex3,EXP_D,seed_42,42,Pracinostat (SB939),test,
+SciPlex3,EXP_D,seed_42,42,AC480 (BMS-599626),test,
+SciPlex3,EXP_D,seed_42,42,PF-573228,test,
+SciPlex3,EXP_D,seed_42,42,Givinostat (ITF2357),test,
+SciPlex3,EXP_D,seed_42,42,Aminoglutethimide ,test,
+SciPlex3,EXP_D,seed_42,42,Tofacitinib (CP-690550) Citrate,test,
+SciPlex3,EXP_D,seed_42,42,Trametinib (GSK1120212),test,
+SciPlex3,EXP_D,seed_42,42,EED226,test,
+SciPlex3,EXP_D,seed_42,42,Meprednisone,test,
+SciPlex3,EXP_D,seed_42,42,ABT-737,test,
+SciPlex3,EXP_D,seed_42,42,AMG-900,test,
+SciPlex3,EXP_D,seed_42,42,Roxadustat (FG-4592),test,
+SciPlex3,EXP_D,seed_42,42,Gandotinib (LY2784544),test,
+SciPlex3,EXP_D,seed_42,42,WHI-P154,test,
+SciPlex3,EXP_D,seed_42,42,Linifanib (ABT-869),test,
+SciPlex3,EXP_D,seed_42,42,Panobinostat (LBH589),test,
+SciPlex3,EXP_D,seed_42,42,Thalidomide,test,
+SciPlex3,EXP_D,seed_42,42,UNC0631,test,
+SciPlex3,EXP_D,seed_42,42,Daphnetin,test,
+SciPlex3,EXP_D,seed_42,42,M344,test,
+SciPlex3,EXP_D,seed_42,42,Raltitrexed,test,
+SciPlex3,EXP_D,seed_42,42,AZ 960,test,
+SciPlex3,EXP_D,seed_42,42,Avagacestat (BMS-708163),test,
+SciPlex3,EXP_D,seed_42,42,MK-5108 (VX-689),test,
+SciPlex3,EXP_D,seed_42,42,ITSA-1 (ITSA1),test,
+SciPlex3,EXP_D,seed_42,42,Tacedinaline (CI994),test,
+SciPlex3,EXP_D,seed_42,42,"Fluorouracil (5-Fluoracil, 5-FU)",test,
+SciPlex3,EXP_D,seed_42,42,TGX-221,test,
+SciPlex3,EXP_D,seed_42,42,UNC1999,test,
+SciPlex3,EXP_D,seed_42,42,Ellagic acid,test,
+SciPlex3,EXP_D,seed_42,42,AZD1480,test,
+SciPlex3,EXP_D,seed_2026,2026,Pracinostat (SB939),train,1
+SciPlex3,EXP_D,seed_2026,2026,Carmofur,train,2
+SciPlex3,EXP_D,seed_2026,2026,Entacapone,train,3
+SciPlex3,EXP_D,seed_2026,2026,AT9283,train,4
+SciPlex3,EXP_D,seed_2026,2026,PD173074,train,5
+SciPlex3,EXP_D,seed_2026,2026,ENMD-2076,train,6
+SciPlex3,EXP_D,seed_2026,2026,Avagacestat (BMS-708163),train,7
+SciPlex3,EXP_D,seed_2026,2026,Raltitrexed,train,8
+SciPlex3,EXP_D,seed_2026,2026,"Baricitinib (LY3009104, INCB028050)",train,9
+SciPlex3,EXP_D,seed_2026,2026,Thiotepa,train,10
+SciPlex3,EXP_D,seed_2026,2026,Sirtinol,train,11
+SciPlex3,EXP_D,seed_2026,2026,Tranylcypromine (2-PCPA) HCl,train,12
+SciPlex3,EXP_D,seed_2026,2026,"Cerdulatinib (PRT062070, PRT2070)",train,13
+SciPlex3,EXP_D,seed_2026,2026,Daphnetin,train,14
+SciPlex3,EXP_D,seed_2026,2026,Meprednisone,train,15
+SciPlex3,EXP_D,seed_2026,2026,AC480 (BMS-599626),train,16
+SciPlex3,EXP_D,seed_2026,2026,Ki16425,train,17
+SciPlex3,EXP_D,seed_2026,2026,Dacinostat (LAQ824),train,18
+SciPlex3,EXP_D,seed_2026,2026,XAV-939,train,19
+SciPlex3,EXP_D,seed_2026,2026,M344,train,20
+SciPlex3,EXP_D,seed_2026,2026,SB431542,train,21
+SciPlex3,EXP_D,seed_2026,2026,AZ 960,train,22
+SciPlex3,EXP_D,seed_2026,2026,AR-42,train,23
+SciPlex3,EXP_D,seed_2026,2026,Lenalidomide (CC-5013),train,24
+SciPlex3,EXP_D,seed_2026,2026,EED226,train,25
+SciPlex3,EXP_D,seed_2026,2026,Panobinostat (LBH589),train,26
+SciPlex3,EXP_D,seed_2026,2026,ITSA-1 (ITSA1),train,27
+SciPlex3,EXP_D,seed_2026,2026,Ramelteon,train,28
+SciPlex3,EXP_D,seed_2026,2026,Motesanib Diphosphate (AMG-706),train,29
+SciPlex3,EXP_D,seed_2026,2026,Filgotinib (GLPG0634),train,30
+SciPlex3,EXP_D,seed_2026,2026,Lapatinib (GW-572016) Ditosylate,train,31
+SciPlex3,EXP_D,seed_2026,2026,TAK-901,train,32
+SciPlex3,EXP_D,seed_2026,2026,Fulvestrant,train,33
+SciPlex3,EXP_D,seed_2026,2026,UNC0631,train,34
+SciPlex3,EXP_D,seed_2026,2026,(+)-JQ1,train,35
+SciPlex3,EXP_D,seed_2026,2026,AZD1480,dev,
+SciPlex3,EXP_D,seed_2026,2026,Trichostatin A (TSA),dev,
+SciPlex3,EXP_D,seed_2026,2026,TG101209,dev,
+SciPlex3,EXP_D,seed_2026,2026,AG-14361,dev,
+SciPlex3,EXP_D,seed_2026,2026,PFI-1 (PF-6405761),dev,
+SciPlex3,EXP_D,seed_2026,2026,Aurora A Inhibitor I,dev,
+SciPlex3,EXP_D,seed_2026,2026,AG-490 (Tyrphostin B42),dev,
+SciPlex3,EXP_D,seed_2026,2026,Streptozotocin (STZ),dev,
+SciPlex3,EXP_D,seed_2026,2026,CUDC-101,dev,
+SciPlex3,EXP_D,seed_2026,2026,Trametinib (GSK1120212),dev,
+SciPlex3,EXP_D,seed_2026,2026,GSK1070916,dev,
+SciPlex3,EXP_D,seed_2026,2026,Tofacitinib (CP-690550) Citrate,dev,
+SciPlex3,EXP_D,seed_2026,2026,Nintedanib (BIBF 1120),dev,
+SciPlex3,EXP_D,seed_2026,2026,PF-573228,dev,
+SciPlex3,EXP_D,seed_2026,2026,Givinostat (ITF2357),dev,
+SciPlex3,EXP_D,seed_2026,2026,WP1066,dev,
+SciPlex3,EXP_D,seed_2026,2026,AICAR (Acadesine),dev,
+SciPlex3,EXP_D,seed_2026,2026,Decitabine,dev,
+SciPlex3,EXP_D,seed_2026,2026,Ellagic acid,dev,
+SciPlex3,EXP_D,seed_2026,2026,Ofloxacin,dev,
+SciPlex3,EXP_D,seed_2026,2026,Droxinostat,test,
+SciPlex3,EXP_D,seed_2026,2026,Gandotinib (LY2784544),test,
+SciPlex3,EXP_D,seed_2026,2026,PF-3845,test,
+SciPlex3,EXP_D,seed_2026,2026,Thalidomide,test,
+SciPlex3,EXP_D,seed_2026,2026,Prednisone ,test,
+SciPlex3,EXP_D,seed_2026,2026,Anacardic Acid,test,
+SciPlex3,EXP_D,seed_2026,2026,Zileuton,test,
+SciPlex3,EXP_D,seed_2026,2026,Tucidinostat (Chidamide),test,
+SciPlex3,EXP_D,seed_2026,2026,Mesna ,test,
+SciPlex3,EXP_D,seed_2026,2026,Clevudine ,test,
+SciPlex3,EXP_D,seed_2026,2026,Selisistat (EX 527),test,
+SciPlex3,EXP_D,seed_2026,2026,MK-0752,test,
+SciPlex3,EXP_D,seed_2026,2026,Linifanib (ABT-869),test,
+SciPlex3,EXP_D,seed_2026,2026,ABT-737,test,
+SciPlex3,EXP_D,seed_2026,2026,CEP-33779,test,
+SciPlex3,EXP_D,seed_2026,2026,S3I-201,test,
+SciPlex3,EXP_D,seed_2026,2026,UNC1999,test,
+SciPlex3,EXP_D,seed_2026,2026,Cediranib (AZD2171),test,
+SciPlex3,EXP_D,seed_2026,2026,WHI-P154,test,
+SciPlex3,EXP_D,seed_2026,2026,A-366,test,
+SciPlex3,EXP_D,seed_2026,2026,Pelitinib (EKB-569),test,
+SciPlex3,EXP_D,seed_2026,2026,AMG-900,test,
+SciPlex3,EXP_D,seed_2026,2026,Glesatinib?(MGCD265),test,
+SciPlex3,EXP_D,seed_2026,2026,"Fluorouracil (5-Fluoracil, 5-FU)",test,
+SciPlex3,EXP_D,seed_2026,2026,MLN8054,test,
+SciPlex3,EXP_D,seed_2026,2026,TGX-221,test,
+SciPlex3,EXP_D,seed_2026,2026,MK-5108 (VX-689),test,
+SciPlex3,EXP_D,seed_2026,2026,PHA-680632,test,
+SciPlex3,EXP_D,seed_2026,2026,Cimetidine ,test,
+SciPlex3,EXP_D,seed_2026,2026,KW-2449,test,
+SciPlex3,EXP_D,seed_2026,2026,Roxadustat (FG-4592),test,
+SciPlex3,EXP_D,seed_2026,2026,Tacedinaline (CI994),test,
+SciPlex3,EXP_D,seed_2026,2026,Aminoglutethimide ,test,
+SciPlex3,EXP_D,seed_2026,2026,Tie2 kinase inhibitor,test,
+SciPlex3,EXP_D,seed_2026,2026,Mercaptopurine (6-MP),test,
+SciPlex3,EXP_D,seed_2026,2026,"Tozasertib (VX-680, MK-0457)",test,
+SciPlex3,EXP_D,seed_2026,2026,Regorafenib (BAY 73-4506),test,
+SciPlex3,EXP_D,seed_2026,2026,Tubastatin A HCl,test,
+SciPlex3,EXP_D,seed_2026,2026,Tanespimycin (17-AAG),test,
+SciPlex3,EXP_D,seed_2026,2026,Iniparib (BSI-201),test,
+SciPlex3,EXP_D,seed_2026,2026,Tazemetostat (EPZ-6438),test,
+SciPlex3,EXP_D,seed_2026,2026,CYC116,test,
+SciPlex3,EXP_D,seed_2026,2026,GSK J1,test,
+SciPlex3,EXP_D,seed_2026,2026,UNC0379,test,
+SciPlex3,EXP_D,seed_2026,2026,BMS-265246,test,
+SciPlex3,EXP_D,seed_3407,3407,Raltitrexed,train,1
+SciPlex3,EXP_D,seed_3407,3407,TG101209,train,2
+SciPlex3,EXP_D,seed_3407,3407,Roxadustat (FG-4592),train,3
+SciPlex3,EXP_D,seed_3407,3407,Tofacitinib (CP-690550) Citrate,train,4
+SciPlex3,EXP_D,seed_3407,3407,Panobinostat (LBH589),train,5
+SciPlex3,EXP_D,seed_3407,3407,Fulvestrant,train,6
+SciPlex3,EXP_D,seed_3407,3407,GSK1070916,train,7
+SciPlex3,EXP_D,seed_3407,3407,CEP-33779,train,8
+SciPlex3,EXP_D,seed_3407,3407,TAK-901,train,9
+SciPlex3,EXP_D,seed_3407,3407,AICAR (Acadesine),train,10
+SciPlex3,EXP_D,seed_3407,3407,AMG-900,train,11
+SciPlex3,EXP_D,seed_3407,3407,Daphnetin,train,12
+SciPlex3,EXP_D,seed_3407,3407,ITSA-1 (ITSA1),train,13
+SciPlex3,EXP_D,seed_3407,3407,Thiotepa,train,14
+SciPlex3,EXP_D,seed_3407,3407,UNC0379,train,15
+SciPlex3,EXP_D,seed_3407,3407,Regorafenib (BAY 73-4506),train,16
+SciPlex3,EXP_D,seed_3407,3407,AG-14361,train,17
+SciPlex3,EXP_D,seed_3407,3407,Entacapone,train,18
+SciPlex3,EXP_D,seed_3407,3407,Aurora A Inhibitor I,train,19
+SciPlex3,EXP_D,seed_3407,3407,(+)-JQ1,train,20
+SciPlex3,EXP_D,seed_3407,3407,Zileuton,train,21
+SciPlex3,EXP_D,seed_3407,3407,Pracinostat (SB939),train,22
+SciPlex3,EXP_D,seed_3407,3407,PHA-680632,train,23
+SciPlex3,EXP_D,seed_3407,3407,CUDC-101,train,24
+SciPlex3,EXP_D,seed_3407,3407,TGX-221,train,25
+SciPlex3,EXP_D,seed_3407,3407,Gandotinib (LY2784544),train,26
+SciPlex3,EXP_D,seed_3407,3407,Tazemetostat (EPZ-6438),train,27
+SciPlex3,EXP_D,seed_3407,3407,GSK J1,train,28
+SciPlex3,EXP_D,seed_3407,3407,Lapatinib (GW-572016) Ditosylate,train,29
+SciPlex3,EXP_D,seed_3407,3407,ABT-737,train,30
+SciPlex3,EXP_D,seed_3407,3407,WHI-P154,train,31
+SciPlex3,EXP_D,seed_3407,3407,Linifanib (ABT-869),train,32
+SciPlex3,EXP_D,seed_3407,3407,Lenalidomide (CC-5013),train,33
+SciPlex3,EXP_D,seed_3407,3407,Cediranib (AZD2171),train,34
+SciPlex3,EXP_D,seed_3407,3407,Prednisone ,train,35
+SciPlex3,EXP_D,seed_3407,3407,"Fluorouracil (5-Fluoracil, 5-FU)",dev,
+SciPlex3,EXP_D,seed_3407,3407,Anacardic Acid,dev,
+SciPlex3,EXP_D,seed_3407,3407,XAV-939,dev,
+SciPlex3,EXP_D,seed_3407,3407,Trametinib (GSK1120212),dev,
+SciPlex3,EXP_D,seed_3407,3407,AZ 960,dev,
+SciPlex3,EXP_D,seed_3407,3407,Ramelteon,dev,
+SciPlex3,EXP_D,seed_3407,3407,Clevudine ,dev,
+SciPlex3,EXP_D,seed_3407,3407,Cimetidine ,dev,
+SciPlex3,EXP_D,seed_3407,3407,AC480 (BMS-599626),dev,
+SciPlex3,EXP_D,seed_3407,3407,CYC116,dev,
+SciPlex3,EXP_D,seed_3407,3407,Streptozotocin (STZ),dev,
+SciPlex3,EXP_D,seed_3407,3407,Tanespimycin (17-AAG),dev,
+SciPlex3,EXP_D,seed_3407,3407,WP1066,dev,
+SciPlex3,EXP_D,seed_3407,3407,AZD1480,dev,
+SciPlex3,EXP_D,seed_3407,3407,Tie2 kinase inhibitor,dev,
+SciPlex3,EXP_D,seed_3407,3407,AG-490 (Tyrphostin B42),dev,
+SciPlex3,EXP_D,seed_3407,3407,MK-5108 (VX-689),dev,
+SciPlex3,EXP_D,seed_3407,3407,PF-3845,dev,
+SciPlex3,EXP_D,seed_3407,3407,"Baricitinib (LY3009104, INCB028050)",dev,
+SciPlex3,EXP_D,seed_3407,3407,PD173074,dev,
+SciPlex3,EXP_D,seed_3407,3407,Motesanib Diphosphate (AMG-706),test,
+SciPlex3,EXP_D,seed_3407,3407,Tranylcypromine (2-PCPA) HCl,test,
+SciPlex3,EXP_D,seed_3407,3407,Tubastatin A HCl,test,
+SciPlex3,EXP_D,seed_3407,3407,KW-2449,test,
+SciPlex3,EXP_D,seed_3407,3407,Tacedinaline (CI994),test,
+SciPlex3,EXP_D,seed_3407,3407,Avagacestat (BMS-708163),test,
+SciPlex3,EXP_D,seed_3407,3407,M344,test,
+SciPlex3,EXP_D,seed_3407,3407,Mercaptopurine (6-MP),test,
+SciPlex3,EXP_D,seed_3407,3407,SB431542,test,
+SciPlex3,EXP_D,seed_3407,3407,Pelitinib (EKB-569),test,
+SciPlex3,EXP_D,seed_3407,3407,UNC0631,test,
+SciPlex3,EXP_D,seed_3407,3407,Selisistat (EX 527),test,
+SciPlex3,EXP_D,seed_3407,3407,Iniparib (BSI-201),test,
+SciPlex3,EXP_D,seed_3407,3407,Decitabine,test,
+SciPlex3,EXP_D,seed_3407,3407,BMS-265246,test,
+SciPlex3,EXP_D,seed_3407,3407,A-366,test,
+SciPlex3,EXP_D,seed_3407,3407,MLN8054,test,
+SciPlex3,EXP_D,seed_3407,3407,ENMD-2076,test,
+SciPlex3,EXP_D,seed_3407,3407,Sirtinol,test,
+SciPlex3,EXP_D,seed_3407,3407,"Tozasertib (VX-680, MK-0457)",test,
+SciPlex3,EXP_D,seed_3407,3407,EED226,test,
+SciPlex3,EXP_D,seed_3407,3407,S3I-201,test,
+SciPlex3,EXP_D,seed_3407,3407,Glesatinib?(MGCD265),test,
+SciPlex3,EXP_D,seed_3407,3407,PFI-1 (PF-6405761),test,
+SciPlex3,EXP_D,seed_3407,3407,Droxinostat,test,
+SciPlex3,EXP_D,seed_3407,3407,Aminoglutethimide ,test,
+SciPlex3,EXP_D,seed_3407,3407,Ofloxacin,test,
+SciPlex3,EXP_D,seed_3407,3407,Filgotinib (GLPG0634),test,
+SciPlex3,EXP_D,seed_3407,3407,Ellagic acid,test,
+SciPlex3,EXP_D,seed_3407,3407,Dacinostat (LAQ824),test,
+SciPlex3,EXP_D,seed_3407,3407,MK-0752,test,
+SciPlex3,EXP_D,seed_3407,3407,Trichostatin A (TSA),test,
+SciPlex3,EXP_D,seed_3407,3407,Tucidinostat (Chidamide),test,
+SciPlex3,EXP_D,seed_3407,3407,Nintedanib (BIBF 1120),test,
+SciPlex3,EXP_D,seed_3407,3407,AR-42,test,
+SciPlex3,EXP_D,seed_3407,3407,Thalidomide,test,
+SciPlex3,EXP_D,seed_3407,3407,Carmofur,test,
+SciPlex3,EXP_D,seed_3407,3407,PF-573228,test,
+SciPlex3,EXP_D,seed_3407,3407,Ki16425,test,
+SciPlex3,EXP_D,seed_3407,3407,Mesna ,test,
+SciPlex3,EXP_D,seed_3407,3407,Givinostat (ITF2357),test,
+SciPlex3,EXP_D,seed_3407,3407,"Cerdulatinib (PRT062070, PRT2070)",test,
+SciPlex3,EXP_D,seed_3407,3407,Meprednisone,test,
+SciPlex3,EXP_D,seed_3407,3407,UNC1999,test,
+SciPlex3,EXP_D,seed_3407,3407,AT9283,test,
+SciPlex3,EXP_D,seed_20261119,20261119,Meprednisone,train,1
+SciPlex3,EXP_D,seed_20261119,20261119,Tazemetostat (EPZ-6438),train,2
+SciPlex3,EXP_D,seed_20261119,20261119,Zileuton,train,3
+SciPlex3,EXP_D,seed_20261119,20261119,Tanespimycin (17-AAG),train,4
+SciPlex3,EXP_D,seed_20261119,20261119,CUDC-101,train,5
+SciPlex3,EXP_D,seed_20261119,20261119,Daphnetin,train,6
+SciPlex3,EXP_D,seed_20261119,20261119,ENMD-2076,train,7
+SciPlex3,EXP_D,seed_20261119,20261119,Roxadustat (FG-4592),train,8
+SciPlex3,EXP_D,seed_20261119,20261119,SB431542,train,9
+SciPlex3,EXP_D,seed_20261119,20261119,Tofacitinib (CP-690550) Citrate,train,10
+SciPlex3,EXP_D,seed_20261119,20261119,TAK-901,train,11
+SciPlex3,EXP_D,seed_20261119,20261119,Tie2 kinase inhibitor,train,12
+SciPlex3,EXP_D,seed_20261119,20261119,Raltitrexed,train,13
+SciPlex3,EXP_D,seed_20261119,20261119,AG-490 (Tyrphostin B42),train,14
+SciPlex3,EXP_D,seed_20261119,20261119,Ramelteon,train,15
+SciPlex3,EXP_D,seed_20261119,20261119,(+)-JQ1,train,16
+SciPlex3,EXP_D,seed_20261119,20261119,WP1066,train,17
+SciPlex3,EXP_D,seed_20261119,20261119,PD173074,train,18
+SciPlex3,EXP_D,seed_20261119,20261119,Cediranib (AZD2171),train,19
+SciPlex3,EXP_D,seed_20261119,20261119,Regorafenib (BAY 73-4506),train,20
+SciPlex3,EXP_D,seed_20261119,20261119,UNC0631,train,21
+SciPlex3,EXP_D,seed_20261119,20261119,Nintedanib (BIBF 1120),train,22
+SciPlex3,EXP_D,seed_20261119,20261119,A-366,train,23
+SciPlex3,EXP_D,seed_20261119,20261119,UNC1999,train,24
+SciPlex3,EXP_D,seed_20261119,20261119,Carmofur,train,25
+SciPlex3,EXP_D,seed_20261119,20261119,Decitabine,train,26
+SciPlex3,EXP_D,seed_20261119,20261119,AR-42,train,27
+SciPlex3,EXP_D,seed_20261119,20261119,Trichostatin A (TSA),train,28
+SciPlex3,EXP_D,seed_20261119,20261119,GSK1070916,train,29
+SciPlex3,EXP_D,seed_20261119,20261119,Sirtinol,train,30
+SciPlex3,EXP_D,seed_20261119,20261119,AZ 960,train,31
+SciPlex3,EXP_D,seed_20261119,20261119,ABT-737,train,32
+SciPlex3,EXP_D,seed_20261119,20261119,Aminoglutethimide ,train,33
+SciPlex3,EXP_D,seed_20261119,20261119,Aurora A Inhibitor I,train,34
+SciPlex3,EXP_D,seed_20261119,20261119,Cimetidine ,train,35
+SciPlex3,EXP_D,seed_20261119,20261119,"Fluorouracil (5-Fluoracil, 5-FU)",dev,
+SciPlex3,EXP_D,seed_20261119,20261119,Filgotinib (GLPG0634),dev,
+SciPlex3,EXP_D,seed_20261119,20261119,Avagacestat (BMS-708163),dev,
+SciPlex3,EXP_D,seed_20261119,20261119,Streptozotocin (STZ),dev,
+SciPlex3,EXP_D,seed_20261119,20261119,MK-5108 (VX-689),dev,
+SciPlex3,EXP_D,seed_20261119,20261119,Tranylcypromine (2-PCPA) HCl,dev,
+SciPlex3,EXP_D,seed_20261119,20261119,Glesatinib?(MGCD265),dev,
+SciPlex3,EXP_D,seed_20261119,20261119,Motesanib Diphosphate (AMG-706),dev,
+SciPlex3,EXP_D,seed_20261119,20261119,AMG-900,dev,
+SciPlex3,EXP_D,seed_20261119,20261119,ITSA-1 (ITSA1),dev,
+SciPlex3,EXP_D,seed_20261119,20261119,Givinostat (ITF2357),dev,
+SciPlex3,EXP_D,seed_20261119,20261119,CEP-33779,dev,
+SciPlex3,EXP_D,seed_20261119,20261119,AZD1480,dev,
+SciPlex3,EXP_D,seed_20261119,20261119,Mesna ,dev,
+SciPlex3,EXP_D,seed_20261119,20261119,XAV-939,dev,
+SciPlex3,EXP_D,seed_20261119,20261119,Ki16425,dev,
+SciPlex3,EXP_D,seed_20261119,20261119,EED226,dev,
+SciPlex3,EXP_D,seed_20261119,20261119,Tucidinostat (Chidamide),dev,
+SciPlex3,EXP_D,seed_20261119,20261119,AICAR (Acadesine),dev,
+SciPlex3,EXP_D,seed_20261119,20261119,Dacinostat (LAQ824),dev,
+SciPlex3,EXP_D,seed_20261119,20261119,S3I-201,test,
+SciPlex3,EXP_D,seed_20261119,20261119,CYC116,test,
+SciPlex3,EXP_D,seed_20261119,20261119,Pelitinib (EKB-569),test,
+SciPlex3,EXP_D,seed_20261119,20261119,AC480 (BMS-599626),test,
+SciPlex3,EXP_D,seed_20261119,20261119,Linifanib (ABT-869),test,
+SciPlex3,EXP_D,seed_20261119,20261119,Lapatinib (GW-572016) Ditosylate,test,
+SciPlex3,EXP_D,seed_20261119,20261119,Droxinostat,test,
+SciPlex3,EXP_D,seed_20261119,20261119,GSK J1,test,
+SciPlex3,EXP_D,seed_20261119,20261119,Iniparib (BSI-201),test,
+SciPlex3,EXP_D,seed_20261119,20261119,Prednisone ,test,
+SciPlex3,EXP_D,seed_20261119,20261119,Clevudine ,test,
+SciPlex3,EXP_D,seed_20261119,20261119,AG-14361,test,
+SciPlex3,EXP_D,seed_20261119,20261119,TGX-221,test,
+SciPlex3,EXP_D,seed_20261119,20261119,Trametinib (GSK1120212),test,
+SciPlex3,EXP_D,seed_20261119,20261119,BMS-265246,test,
+SciPlex3,EXP_D,seed_20261119,20261119,MLN8054,test,
+SciPlex3,EXP_D,seed_20261119,20261119,Tacedinaline (CI994),test,
+SciPlex3,EXP_D,seed_20261119,20261119,Thalidomide,test,
+SciPlex3,EXP_D,seed_20261119,20261119,PF-573228,test,
+SciPlex3,EXP_D,seed_20261119,20261119,UNC0379,test,
+SciPlex3,EXP_D,seed_20261119,20261119,"Baricitinib (LY3009104, INCB028050)",test,
+SciPlex3,EXP_D,seed_20261119,20261119,PFI-1 (PF-6405761),test,
+SciPlex3,EXP_D,seed_20261119,20261119,Mercaptopurine (6-MP),test,
+SciPlex3,EXP_D,seed_20261119,20261119,Panobinostat (LBH589),test,
+SciPlex3,EXP_D,seed_20261119,20261119,TG101209,test,
+SciPlex3,EXP_D,seed_20261119,20261119,Thiotepa,test,
+SciPlex3,EXP_D,seed_20261119,20261119,Gandotinib (LY2784544),test,
+SciPlex3,EXP_D,seed_20261119,20261119,Fulvestrant,test,
+SciPlex3,EXP_D,seed_20261119,20261119,Ofloxacin,test,
+SciPlex3,EXP_D,seed_20261119,20261119,AT9283,test,
+SciPlex3,EXP_D,seed_20261119,20261119,KW-2449,test,
+SciPlex3,EXP_D,seed_20261119,20261119,Pracinostat (SB939),test,
+SciPlex3,EXP_D,seed_20261119,20261119,"Cerdulatinib (PRT062070, PRT2070)",test,
+SciPlex3,EXP_D,seed_20261119,20261119,Lenalidomide (CC-5013),test,
+SciPlex3,EXP_D,seed_20261119,20261119,Ellagic acid,test,
+SciPlex3,EXP_D,seed_20261119,20261119,M344,test,
+SciPlex3,EXP_D,seed_20261119,20261119,PHA-680632,test,
+SciPlex3,EXP_D,seed_20261119,20261119,Entacapone,test,
+SciPlex3,EXP_D,seed_20261119,20261119,"Tozasertib (VX-680, MK-0457)",test,
+SciPlex3,EXP_D,seed_20261119,20261119,Selisistat (EX 527),test,
+SciPlex3,EXP_D,seed_20261119,20261119,MK-0752,test,
+SciPlex3,EXP_D,seed_20261119,20261119,PF-3845,test,
+SciPlex3,EXP_D,seed_20261119,20261119,Tubastatin A HCl,test,
+SciPlex3,EXP_D,seed_20261119,20261119,WHI-P154,test,
+SciPlex3,EXP_D,seed_20261119,20261119,Anacardic Acid,test,

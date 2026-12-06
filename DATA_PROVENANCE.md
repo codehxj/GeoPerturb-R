@@ -1,0 +1,1 @@
+Original sources: GEO GSE306429, Arc Institute PIE Tahoe-100M pinned release, scPerturb/SciPlex3 deposition. Exact local versions, hashes, filters and license/access constraints: `docs/RAW_DATA_MANIFEST.md` and the immutable numerical handoff. This candidate contains source code and identifiers, no raw 100M cells or third-party H5AD.

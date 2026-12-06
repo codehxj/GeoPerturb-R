@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+h5py
+anndata
+scikit-learn
+openpyxl # read-only XLSX validation
