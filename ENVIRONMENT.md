@@ -1,1 +1,0 @@
-Python 3.11 was used in the frozen analysis. Install `requirements.txt` in an isolated environment. Spreadsheet source-data rebuilding used the separately bundled `@oai/artifact-tool` runtime; it is not included as a vendored dependency. External raw data must be obtained under their original access terms.
