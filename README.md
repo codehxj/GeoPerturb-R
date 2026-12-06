@@ -15,17 +15,21 @@ GeoPerturb-R predicts a drug's gene-expression response in a recipient cellular 
 
 1. **Source scaling.** Fit a recipient-specific scalar $s$ on paired training responses. For a query with measured source response $x$, the baseline is $s x$.
 2. **Residual Ridge.** Fit a regularized map to the training residuals $y-sx$. The correction $c(x)$ lies in the row space of those residuals. The fitted prediction is $s x+c(x)$. Development drugs select the regularization and the correction amplitude in the unweighted fit. Evaluation drug identities are held out from model fitting and selection.
-3. **Residual-space diagnostics.** After revealing a held-out recipient response $y$, let $e=y-sx$ and let $P$ project onto the numerical row space of the training residuals. For positive denominators, coverage $C$, signed utilization $U$ and relative MSE gain satisfy
-
-   $$
-   C=\frac{\lVert Pe\rVert^2}{\lVert e\rVert^2},\qquad
-   U=1-\frac{\lVert Pe-c(x)\rVert^2}{\lVert Pe\rVert^2},\qquad
-   CU=\frac{\lVert e\rVert^2-\lVert e-c(x)\rVert^2}{\lVert e\rVert^2}.
-   $$
-
-   Coverage measures how much baseline residual energy is represented by the training residual space. Negative utilization means the correction increases error within that space. For grouped evaluations, sum the relevant energies over conditions before forming each ratio.
+3. **Residual-space diagnostics.** Use coverage and signed utilization to quantify how much baseline residual energy the training residual space represents and how much the fitted correction reduces error.
 4. **Directional analysis.** In the training residual SVD basis, a component with correction coefficient $a_j$ and recipient residual coefficient $m_j$ contributes $2m_j a_j-a_j^2$ to the reduction in squared error. Nested projections reveal how adding directions changes the gain of a fixed fit. The paper also evaluates separate low-rank fits with regularization tuned on development data for each candidate rank.
 5. **Cross-arm calibration.** For ILD2, keep the ILD1 correction $c_0(x)$ fixed and estimate a single multiplier $\gamma\in[0,1]$ from paired ILD2 calibration drugs. The prediction becomes $s x+\gamma c_0(x)$. Within each fold, the calibration and evaluation panels use disjoint drug identities.
+
+### Coverage, utilization and relative gain
+
+After revealing a held-out recipient response $y$, let $e=y-sx$ and let $P$ project onto the numerical row space of the training residuals. For positive denominators, coverage $C$ and signed utilization $U$ satisfy
+
+```math
+C=\frac{\lVert Pe\rVert^2}{\lVert e\rVert^2},\qquad
+U=1-\frac{\lVert Pe-c(x)\rVert^2}{\lVert Pe\rVert^2},\qquad
+CU=\frac{\lVert e\rVert^2-\lVert e-c(x)\rVert^2}{\lVert e\rVert^2}.
+```
+
+The product $CU$ gives the relative MSE gain over source scaling. Negative utilization means the correction increases error within the projected space. For grouped evaluations, sum the relevant energies over conditions before forming each ratio.
 
 ## Reported results
 
